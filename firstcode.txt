@@ -1,0 +1,4 @@
+Hello world!
+this is another line.
+this line is to check 3rd commit.
+to test the git diff command.
